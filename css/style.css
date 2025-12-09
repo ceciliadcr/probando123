@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+	--color-general:#686868;
+	--color-titulos:#303030;
+	--color-hover-menu:#FE8F01;
+	--fondo-header:#202020;
+	--fondo-footer: #353330;
+	--letra-footer: #777;
+}
+body{
+	font-size: 17px;
+	color: #666;
+}
+header{
+	background-color: var(--fondo-header);
+}
+h2{
+	text-align: center;
+	font-family: alegreya;
+	font-size: 30px;
+	padding: 50px;
+	
+}
+p{
+	text-align: center;
+	font-family: alegreya, serif;
+	font-size: 30px;
+	padding: 15px;
+	
+}
+
+.hero{
+	background-image: url(../img/hero-image.jpg);
+	background-size: cover;
+	background-position: top center;
+	padding: 17.5% 0;
+}
+
+.titulo{
+	color: #FFFFFF;
+	text-align: center;
+	font-family: Alegreya;
+	font-size: 60px;
+}
+
+.contenido{
+	color: #FFFFFF;
+	text-align: center;
+	font-family: Alegreya, serif;
+	font-size: 30px;
+	padding: 20px;
+}
+
+.btn{
+	padding: 20px 30px;
+	font-size: 18px;
+	font-weight: 800;
+	border-radius: 15px;
+	background-color: #000000;
+	color: #FFFFFF;
+}
+#location{
+	background-color: #F8F8F8;
+}
+
+footer{
+	background-color: var(--fondo-footer);
+	padding: 15px 0;
+	color: var(--letra-footer);
+	text-align: center;
+}
+
+.imagenes{
+	padding-top: 			20px;
+	padding-bottom: 		20px;
+}
+
+footer img {
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
